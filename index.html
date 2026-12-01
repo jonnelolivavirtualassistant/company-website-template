@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Title & description are filled in from site.config.js -->
+  <title>Company</title>
+  <meta name="description" content="">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <!-- 1) Your content. 2) The engine that renders it. -->
+  <script src="site.config.js"></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner container">
+      <a class="site-logo" href="#top" data-slot="logo"></a>
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+          <span>Menu</span>
+        </button>
+        <ul id="site-menu" class="site-menu" popover="auto" data-slot="nav"></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero" data-section="hero"></section>
+    <section class="clients" data-section="clients" aria-label="Clients"></section>
+    <section class="section" id="services" tabindex="-1" data-section="services"></section>
+    <section class="section section-alt" id="about" tabindex="-1" data-section="about"></section>
+    <section class="section" id="process" tabindex="-1" data-section="process"></section>
+    <section class="section section-alt" id="work" tabindex="-1" data-section="work"></section>
+    <section class="section" id="testimonials" tabindex="-1" data-section="testimonials"></section>
+    <section class="section section-alt" id="pricing" tabindex="-1" data-section="pricing"></section>
+    <section class="section" id="faq" tabindex="-1" data-section="faq"></section>
+    <section class="cta-section" data-section="cta"></section>
+    <section class="section" id="contact" tabindex="-1" data-section="contact"></section>
+  </main>
+
+  <footer class="site-footer" data-section="footer"></footer>
+
+  <noscript><p class="noscript">Please enable JavaScript to view this website.</p></noscript>
+</body>
+</html>

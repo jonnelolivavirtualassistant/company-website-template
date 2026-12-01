@@ -1,0 +1,16 @@
+/*
+Theme Name: Company Starter
+Theme URI: https://example.com/company-starter
+Author: Your Name
+Description: A clean, editable block theme for company websites. Ships with a full homepage (hero, services, about, process, case studies, testimonials, pricing, FAQ, call to action and a working contact form) built from regular blocks, so everything is editable in the page editor. Colors and fonts live in Appearance > Editor > Styles.
+Requires at least: 6.6
+Tested up to: 6.9
+Requires PHP: 7.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: company-starter
+Tags: block-patterns, full-site-editing, one-column, wide-blocks, custom-colors, editor-style
+*/
+
+/* Theme styles live in assets/css/site.css. */
